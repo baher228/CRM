@@ -4,8 +4,7 @@
     "build": "node init && vite build",
     "preview": "vite preview",
     "test": "vitest run tests",
-    "test:e2e": "playwright test",
-    "preinstall": "node dist/setup.js"
+    "test:e2e": "playwright test"
   },
   "dependencies": {
     "@vitejs/plugin-react": "^4.6.0",
